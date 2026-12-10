@@ -1,0 +1,10 @@
+{
+  "name": "watch-to-phone-handoff",
+  "version": "0.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "exports": "./index.mjs",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
